@@ -21,7 +21,8 @@ NOT a final project build — a 4–8 hour experiment to decide GO / NO-GO.
 
 ```
 satquery_feasibility/
-├── data/           # bigearthnet, vrsbench, rsvqa, cdvqa (download only — locked)
+├── docs/          # playbook.md (full feasibility playbook), DATA_PULL.md (dataset download guide)
+├── data/          # bigearthnet, vrsbench, rsvqa, cdvqa (download only — locked)
 ├── models/
 ├── configs/
 ├── scripts/
@@ -48,7 +49,7 @@ nvidia-smi && nvcc --version
 python -m venv .venv && source .venv/bin/activate
 pip install -r requirements.txt
 
-# 1. Download datasets into data/ (see playbook §3 for URLs)
+# 1. Download datasets into data/ (see docs/DATA_PULL.md for full pull guide, playbook §3 for URLs)
 python scripts/verify_datasets.py
 
 # 2. Preprocess (RGB + fused 5-channel)

@@ -1,0 +1,15 @@
+torch>=2.3
+transformers>=4.39
+accelerate>=0.28
+peft>=0.10
+datasets>=2.19
+evaluate>=0.4
+ninja
+wandb
+numpy
+Pillow
+rasterio
+scikit-learn
+
+# Install separately, after torch:
+# pip install flash-attn --no-build-isolation
